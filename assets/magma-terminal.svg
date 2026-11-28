@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="360" height="320" role="img" aria-label="MAGMA 17Labs Quant Terminal Preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d141b"/>
+      <stop offset="100%" stop-color="#090d12"/>
+    </linearGradient>
+    <linearGradient id="waveFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d97757" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#d97757" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="accentGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f5c4a"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#0f5c4a"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Card frame -->
+  <rect x="1" y="1" width="358" height="318" rx="12" fill="url(#bg)" stroke="#1e2d3a" stroke-width="1.5"/>
+  <rect x="1" y="1" width="358" height="3" rx="1.5" fill="url(#accentGlow)"/>
+
+  <!-- Top terminal chrome -->
+  <circle cx="20" cy="21" r="4" fill="#ef4444" opacity="0.85"/>
+  <circle cx="34" cy="21" r="4" fill="#f59e0b" opacity="0.85"/>
+  <circle cx="48" cy="21" r="4" fill="#10b981" opacity="0.85"/>
+  <text x="66" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#cbd5e1" letter-spacing="0.8">MAGMA · 1W TERMINAL</text>
+
+  <!-- Live badge -->
+  <rect x="275" y="12" width="69" height="18" rx="4" fill="#064e3b" stroke="#10b981" stroke-opacity="0.5" stroke-width="1"/>
+  <circle cx="286" cy="21" r="3" fill="#34d399"/>
+  <text x="294" y="24.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#a7f3d0">NO-REPAINT</text>
+
+  <line x1="14" y1="38" x2="346" y2="38" stroke="#18232e" stroke-width="1"/>
+
+  <!-- Subtle price grid -->
+  <g stroke="#16202b" stroke-width="1">
+    <line x1="18" y1="68" x2="342" y2="68"/>
+    <line x1="18" y1="104" x2="342" y2="104"/>
+    <line x1="18" y1="140" x2="342" y2="140"/>
+    <line x1="18" y1="176" x2="342" y2="176"/>
+  </g>
+
+  <!-- Hidden-future curtain to the right of Trigger bar (Bar Replay nod) -->
+  <rect x="234" y="42" width="110" height="232" fill="#06090d" opacity="0.45"/>
+
+  <!-- SMA 100w dashed gold curve -->
+  <path d="M 24 166 C 65 156, 108 132, 152 124 C 194 117, 232 128, 286 112 C 308 106, 326 98, 338 94"
+        fill="none" stroke="#eab308" stroke-width="1.4" stroke-dasharray="4 3" opacity="0.82"/>
+
+  <!-- Weekly Candles (uptrend -> pullback -> accumulation -> trigger -> rebound) -->
+  <!-- x, wickTop, wickBot, bodyTop, bodyH, color -->
+  <g stroke-width="1.3">
+    <!-- Rally -->
+    <line x1="30" y1="138" x2="30" y2="164" stroke="#22c55e"/><rect x="26.5" y="144" width="7" height="14" rx="1" fill="#22c55e"/>
+    <line x1="46" y1="126" x2="46" y2="152" stroke="#22c55e"/><rect x="42.5" y="131" width="7" height="15" rx="1" fill="#22c55e"/>
+    <line x1="62" y1="112" x2="62" y2="138" stroke="#22c55e"/><rect x="58.5" y="117" width="7" height="14" rx="1" fill="#22c55e"/>
+    <line x1="78" y1="100" x2="78" y2="124" stroke="#22c55e"/><rect x="74.5" y="105" width="7" height="13" rx="1" fill="#22c55e"/>
+    <line x1="94" y1="90"  x2="94" y2="112" stroke="#22c55e"/><rect x="90.5" y="94"  width="7" height="11" rx="1" fill="#22c55e"/>
+    <line x1="110" y1="78" x2="110" y2="102" stroke="#22c55e"/><rect x="106.5" y="82" width="7" height="13" rx="1" fill="#22c55e"/>
+    <line x1="126" y1="72" x2="126" y2="96"  stroke="#ef4444"/><rect x="122.5" y="79" width="7" height="11" rx="1" fill="#ef4444"/>
+    <!-- Pullback / capitulation -->
+    <line x1="142" y1="86"  x2="142" y2="116" stroke="#ef4444"/><rect x="138.5" y="90"  width="7" height="18" rx="1" fill="#ef4444"/>
+    <line x1="158" y1="102" x2="158" y2="132" stroke="#ef4444"/><rect x="154.5" y="107" width="7" height="19" rx="1" fill="#ef4444"/>
+    <line x1="174" y1="120" x2="174" y2="154" stroke="#ef4444"/><rect x="170.5" y="126" width="7" height="21" rx="1" fill="#ef4444"/>
+    <line x1="190" y1="142" x2="190" y2="172" stroke="#ef4444"/><rect x="186.5" y="147" width="7" height="18" rx="1" fill="#ef4444"/>
+    <line x1="206" y1="154" x2="206" y2="178" stroke="#ef4444"/><rect x="202.5" y="158" width="7" height="12" rx="1" fill="#ef4444"/>
+    <!-- Stabilization + TRIGGER bar at x=234 -->
+    <line x1="220" y1="152" x2="220" y2="175" stroke="#22c55e"/><rect x="216.5" y="157" width="7" height="10" rx="1" fill="#22c55e"/>
+    <line x1="234" y1="138" x2="234" y2="165" stroke="#10b981"/><rect x="230.5" y="143" width="7" height="16" rx="1" fill="#10b981"/>
+    <!-- Post-trigger rebound (subtle ghosted future preview) -->
+    <g opacity="0.55">
+      <line x1="252" y1="124" x2="252" y2="148" stroke="#22c55e"/><rect x="248.5" y="129" width="7" height="14" rx="1" fill="#22c55e"/>
+      <line x1="268" y1="112" x2="268" y2="136" stroke="#22c55e"/><rect x="264.5" y="117" width="7" height="13" rx="1" fill="#22c55e"/>
+      <line x1="284" y1="98"  x2="284" y2="124" stroke="#22c55e"/><rect x="280.5" y="103" width="7" height="14" rx="1" fill="#22c55e"/>
+      <line x1="300" y1="86"  x2="300" y2="110" stroke="#22c55e"/><rect x="296.5" y="90"  width="7" height="14" rx="1" fill="#22c55e"/>
+      <line x1="316" y1="74"  x2="316" y2="98"  stroke="#22c55e"/><rect x="312.5" y="78"  width="7" height="13" rx="1" fill="#22c55e"/>
+      <line x1="332" y1="62"  x2="332" y2="86"  stroke="#22c55e"/><rect x="328.5" y="66"  width="7" height="14" rx="1" fill="#22c55e"/>
+    </g>
+  </g>
+
+  <!-- Vertical Trigger confirmation line -->
+  <line x1="234" y1="44" x2="234" y2="274" stroke="#10b981" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.85"/>
+
+  <!-- Glowing TRIGGER dot -->
+  <circle cx="234" cy="143" r="8" fill="#10b981" opacity="0.22"/>
+  <circle cx="234" cy="143" r="4.2" fill="#34d399" stroke="#ecfdf5" stroke-width="1.4" filter="url(#glow)"/>
+
+  <!-- Floating TRIGGER pill -->
+  <rect x="244" y="48" width="94" height="22" rx="5" fill="#064e3b" stroke="#34d399" stroke-width="1"/>
+  <circle cx="256" cy="59" r="3.2" fill="#34d399"/>
+  <text x="264" y="62.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#ecfdf5" letter-spacing="0.4">TRIGGER · 1W</text>
+
+  <!-- Divider between Price Pane & MAGMA PULSE Sub-pane -->
+  <line x1="14" y1="194" x2="346" y2="194" stroke="#1b2733" stroke-width="1"/>
+  <text x="20" y="209" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#94a3b8" letter-spacing="0.7">MAGMA PULSE</text>
+  <text x="95" y="209" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#d97757">ACCUMULATION WAVE</text>
+
+  <!-- Threshold lines 80 & 50 -->
+  <line x1="18" y1="224" x2="342" y2="224" stroke="#10b981" stroke-width="0.9" stroke-dasharray="3 3" opacity="0.4"/>
+  <line x1="18" y1="246" x2="342" y2="246" stroke="#d97757" stroke-width="0.9" stroke-dasharray="3 3" opacity="0.45"/>
+  <line x1="18" y1="274" x2="342" y2="274" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Terracotta MAGMA PULSE wave -->
+  <path d="M 18 274 L 154 274 C 166 274, 174 260, 184 242 C 192 227, 198 214, 206 216 C 215 218, 224 236, 234 252 L 234 274 Z"
+        fill="url(#waveFill)"/>
+  <path d="M 18 274 L 154 274 C 166 274, 174 260, 184 242 C 192 227, 198 214, 206 216 C 215 218, 224 236, 234 252"
+        fill="none" stroke="#e07a5f" stroke-width="2" stroke-linecap="round"/>
+  <!-- Teal right-shoulder confirmation highlight -->
+  <path d="M 218 228 C 224 236, 229 244, 234 252"
+        fill="none" stroke="#2dd4bf" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="234" cy="252" r="3.8" fill="#2dd4bf" stroke="#0d141b" stroke-width="1.2"/>
+
+  <!-- Footer telemetry bar -->
+  <line x1="14" y1="286" x2="346" y2="286" stroke="#18232e" stroke-width="1"/>
+  <text x="20" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748b">2,592 ASSETS</text>
+  <text x="108" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748b">·</text>
+  <text x="120" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748b">WALK-FORWARD OOS</text>
+  <text x="234" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748b">·</text>
+  <text x="246" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#34d399">app.17-labs.com</text>
+</svg>
